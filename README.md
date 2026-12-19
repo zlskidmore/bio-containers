@@ -8,7 +8,7 @@ This repository keeps container definitions in one place so they are easier to i
 
 ## Container recipes
 
-The repository contains 31 container recipes.
+The repository contains 32 container recipes.
 
 | Tool or environment | Purpose | Build recipe |
 | --- | --- | --- |
@@ -35,6 +35,7 @@ The repository contains 31 container recipes.
 | rMATS-turbo | Differential alternative splicing analysis | [rmats-turbo](./rmats-turbo/) |
 | Salmon | Transcript abundance quantification | [salmon](./salmon/) |
 | SciClone | Tumor subclonal population analysis | [sciclone](./sciclone/) |
+| Sequoia | Phylogenetic tree reconstruction from somatic mutations (Linux AMD64) | [sequoia](./sequoia/) |
 | SigProfilerExtractor | Mutational signature extraction | [sigprofilerextractractor](./sigprofilerextractractor/) |
 | Somalier | Sample identity and relatedness checks | [somalier](./somalier/) |
 | STAR | Spliced RNA-seq alignment | [star](./star/) |
