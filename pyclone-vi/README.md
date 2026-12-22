@@ -25,5 +25,3 @@ The working directory is `/data`. Add `-v "$PWD:/data"` before the image name to
 ## Docker Hub
 
 [zlskidmore/pyclone-vi](https://hub.docker.com/r/zlskidmore/pyclone-vi)
-
-To migrate from `zlskidmore/pyclone-iv`, change the repository name to `zlskidmore/pyclone-vi` and keep the same tag and command.
