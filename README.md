@@ -8,7 +8,7 @@ This repository keeps container definitions in one place so they are easier to i
 
 ## Container recipes
 
-The repository contains 32 container recipes.
+The repository contains 34 container recipes.
 
 | Tool or environment | Purpose | Build recipe |
 | --- | --- | --- |
@@ -24,9 +24,11 @@ The repository contains 32 container recipes.
 | HTSeq | Read counting against genomic features | [htseq](./htseq/) |
 | kallisto | Transcript abundance quantification | [kallisto](./kallisto/) |
 | Kraken 2 | Taxonomic classification of sequencing reads | [kraken2](./kraken2/) |
+| MegaDepth | Sequencing coverage and BigWig summaries | [megadepth](./megadepth/) |
 | minimap2 | Long-read and assembly alignment | [minimap2](./minimap2/) |
 | mosdepth | Sequencing depth and coverage summaries | [mosdepth](./mosdepth/) |
 | MultiQC | Aggregate quality-control reports | [multiqc](./multiqc/) |
+| Nextflow | Workflow orchestration and execution | [nextflow](./nextflow/) |
 | OptiType | HLA class I typing at HLA-A, HLA-B, and HLA-C | [optitype](./optitype/) |
 | Picard | Sequencing data manipulation and metrics | [picard](./picard/) |
 | preseq | Library complexity estimation | [preseq](./preseq/) |
