@@ -32,7 +32,7 @@ The repository contains 34 container recipes.
 | OptiType | HLA class I typing at HLA-A, HLA-B, and HLA-C | [optitype](./optitype/) |
 | Picard | Sequencing data manipulation and metrics | [picard](./picard/) |
 | preseq | Library complexity estimation | [preseq](./preseq/) |
-| PyClone-VI and PhyClone | Clonal clustering and tumor phylogeny inference | [pyclone-iv](./pyclone-iv/) |
+| PyClone-VI and PhyClone | Clonal clustering and tumor phylogeny inference | [pyclone-vi](./pyclone-vi/) |
 | R, Bioconductor, and CRAN environment | R-based analysis and visualization | [r-bioc-cran](./r-bioc-cran/) |
 | rMATS-turbo | Differential alternative splicing analysis | [rmats-turbo](./rmats-turbo/) |
 | Salmon | Transcript abundance quantification | [salmon](./salmon/) |
