@@ -56,14 +56,14 @@ Find images under the [zlskidmore Docker Hub profile](https://hub.docker.com/u/z
 Start with `bio-base`, the shared environment at the core of this collection. To pull it and check the bundled samtools installation:
 
 ```bash
-docker pull zlskidmore/bio-base:1.0.0
-docker run --rm zlskidmore/bio-base:1.0.0 samtools --version
+docker pull zlskidmore/bio-base:1.1.0
+docker run --rm zlskidmore/bio-base:1.1.0 samtools --version
 ```
 
 To make files in your current directory available inside the container:
 
 ```bash
-docker run --rm -v "$PWD:/data" -w /data zlskidmore/bio-base:1.0.0 \
+docker run --rm -v "$PWD:/data" -w /data zlskidmore/bio-base:1.1.0 \
     samtools flagstat reads.bam > flagstat.txt
 ```
 
@@ -76,21 +76,21 @@ Clone the repository and build the core image:
 ```bash
 git clone https://github.com/zlskidmore/bio-containers.git
 cd bio-containers
-docker build -t zlskidmore/bio-base:1.0.0 ./bio-base
+docker build -t zlskidmore/bio-base:1.1.0 ./bio-base
 ```
 
 Replace the image name, tag, and directory with those for your chosen tool. Recipes that use `zlskidmore/bio-base` pull the base image specified in their Dockerfile.
 
 ## Platform support
 
-The published `bio-base:1.0.0` image provides both `linux/amd64` and `linux/arm64` variants. Architecture support for other images depends on the tool, its dependencies, and the published tag; check each image before choosing a platform.
+The published `bio-base:1.1.0` image provides both `linux/amd64` and `linux/arm64` variants. Architecture support for other images depends on the tool, its dependencies, and the published tag; check each image before choosing a platform.
 
 Docker Buildx can build bio-base for both architectures and save a multi-platform OCI archive:
 
 ```bash
 docker buildx build --platform linux/amd64,linux/arm64 \
-    -t zlskidmore/bio-base:1.0.0 \
-    --output type=oci,dest=bio-base-1.0.0.tar ./bio-base
+    -t zlskidmore/bio-base:1.1.0 \
+    --output type=oci,dest=bio-base-1.1.0.tar ./bio-base
 ```
 
 This requires a builder configured for both target architectures.

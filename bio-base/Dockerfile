@@ -4,9 +4,9 @@ FROM ubuntu:24.04
 
 ARG DEBIAN_FRONTEND=noninteractive
 
-ENV samtools_version=1.23
-ENV bcftools_version=1.23
-ENV htslib_version=1.23
+ENV samtools_version=1.25
+ENV bcftools_version=1.25
+ENV htslib_version=1.25
 ENV bedtools_version=2.31.1
 
 # Base packages (build + runtime utils)
@@ -57,6 +57,9 @@ RUN set -eux; \
     wget -q https://github.com/samtools/htslib/releases/download/${htslib_version}/htslib-${htslib_version}.tar.bz2; \
     wget -q https://github.com/samtools/samtools/releases/download/${samtools_version}/samtools-${samtools_version}.tar.bz2; \
     wget -q https://github.com/samtools/bcftools/releases/download/${bcftools_version}/bcftools-${bcftools_version}.tar.bz2; \
+    echo "158c271e4e2986bb2dd11283b640edc10c56695b293df77a109ce99480303730  htslib-${htslib_version}.tar.bz2" | sha256sum -c -; \
+    echo "8bbd2b3cb447953149a74ab0b00e3ec4e88a789a27b8373a31fa6b5b2dee02b1  samtools-${samtools_version}.tar.bz2" | sha256sum -c -; \
+    echo "f96e583d2315998645bb56756f1c8f230c489512db2655b0f623198ebc8a2d99  bcftools-${bcftools_version}.tar.bz2" | sha256sum -c -; \
     tar -xjf htslib-${htslib_version}.tar.bz2; \
     tar -xjf samtools-${samtools_version}.tar.bz2; \
     tar -xjf bcftools-${bcftools_version}.tar.bz2; \
